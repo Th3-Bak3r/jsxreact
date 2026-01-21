@@ -25,8 +25,8 @@ function App() {
           <>
             <h3>Hello, {firstName}</h3>
             <img
-              src="https://cdn.pixabay.com/photo/2023/11/17/13/36/momentum4wireless-8394337_1280.jpg"
-              alt="hello"
+              src="https://images.pexels.com/photos/1754895/pexels-photo-1754895.jpeg"
+              alt="hello cat"
               style={{ marginTop: "10px" }}
             />
           </>
